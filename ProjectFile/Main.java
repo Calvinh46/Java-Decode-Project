@@ -19,12 +19,24 @@ class Main {
     char[] sub2 = new char[5];
     sub2[0] = '\u270c'; //Victory
     sub2[1] = '\u261c'; //Hand Point Left
-    sub2[2] = '\u1f59'; //
-    sub2[3] = '\u2666';  
-    sub2[4] = '\u270c'; 
+    sub2[2] = '\u2706'; //Phone 
+    sub2[3] = '\u2752'; //Lower Right Square
+    sub2[4] = '\u272a'; //Circle Star
+
+    print(indexOf('a',sub));
+    print(indexOf('\u270c',sub2));
 
     print(indexOf('e',sub));
-    print(indexOf('\u2666',sub2));
+    print(indexOf('\u261c',sub2));
+
+    print(indexOf('i',sub));
+    print(indexOf('\u2706',sub2));
+
+    print(indexOf('o',sub));
+    print(indexOf('\u2752',sub2));
+
+    print(indexOf('u',sub));
+    print(indexOf('\u272a',sub2));
     
     String file = Input.readFile("Original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
@@ -32,6 +44,8 @@ class Main {
 
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
     Input.writeFile("Decode.txt", decodedMsg);
+    
+    
   }
   
   //other stuff
@@ -60,10 +74,6 @@ class Main {
       }
     }
     return -1;
-  }
-  int randInt(int lower, int upper){
-    int range = upper - lower;
-    return (int)(Math.random()*range+lower);
   }
 
 }
