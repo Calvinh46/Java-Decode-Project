@@ -1,3 +1,4 @@
+//Caesar Cipher
 class Main {
   public static void main(String[] args) {
     (new Main()).init();
@@ -119,10 +120,10 @@ class Main {
     
     String file = Input.readFile("original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
-    Input.writeFile("Encode2.txt",encodedMsg);
+    Input.writeFile("Encode.txt",encodedMsg);
 
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
-    Input.writeFile("Decode2.txt", decodedMsg);
+    Input.writeFile("Decode.txt", decodedMsg);
     
     
   }
